@@ -1,6 +1,7 @@
 # Local build binaries (published exclusively via GitHub Releases)
 dist/
 *.exe
+*.zip
 build/
 
 # Python / Private assets (must never be committed to this binary-only repo)

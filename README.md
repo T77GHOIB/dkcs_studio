@@ -5,7 +5,7 @@
 [![Release](https://img.shields.io/badge/Release-v1.0.0-6366f1?style=for-the-badge)](https://github.com/muhammadalwansyah/dkcs_studio/releases/tag/v1.0.0)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0ea5e9?style=for-the-badge)](https://github.com/muhammadalwansyah/dkcs_studio/releases/latest)
 [![Steam Build](https://img.shields.io/badge/Steam%20Build-12271579-22c55e?style=for-the-badge)](#supported-game-version--safety-gate)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-63%2F68%20Clean%20%285%2F68%20Heuristic%29-f59e0b?style=for-the-badge)](#virustotal-security-report)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F67%20Clean-22c55e?style=for-the-badge)](#virustotal-security-report)
 [![Support](https://img.shields.io/badge/Support-SociaBuzz%20Tribe-ec4899?style=for-the-badge)](https://sociabuzz.com/t77ghoib/tribe)
 
 > [!IMPORTANT]
@@ -14,7 +14,7 @@
 > **Dokapon Kingdom Studio** is an independent, unofficial fan-made companion and memory-research tool built strictly for **development, research, UI/UX experimentation, and offline single-player sandbox play**.
 > It is **NOT affiliated with, endorsed by, sponsored by, or connected to** Dokapon, Sting, Idea Factory International, Compile Heart, Examu, or Valve / Steam in any way. All game trademarks, characters, and assets belong to their respective owners.
 >
-> **Binary-Only Public Repository:** This GitHub repository publishes **only** the compiled Windows release (`Dokapon_Kingdom_Studio.exe`), documentation, license, and screenshots. Source code and signing utilities are intentionally withheld from public distribution.
+> **Binary-Only Public Repository:** This GitHub repository publishes **only** the compiled Windows portable release (`Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip`), documentation, license, and screenshots. Source code and signing utilities are intentionally withheld from public distribution.
 
 ---
 
@@ -28,29 +28,32 @@
   - [Single Player Only (Sandbox & World Control)](#single-player-only-sandbox--world-control)
   - [System, Activity Logs & Freemium Licensing](#system-activity-logs--freemium-licensing)
 - [Freemium Model & Supporter Activation](#freemium-model--supporter-activation)
-- [VirusTotal Security Report](#virustotal-security-report)
+- [VirusTotal Security Report (0 / 67 Clean)](#virustotal-security-report)
 - [FAQ & Troubleshooting](#faq--troubleshooting)
 
 ---
 
 ## Download & Verify
 
-Download the compiled executable exclusively from the official GitHub Releases page below and verify its cryptographic hash before launching.
+Download the native compiled portable archive exclusively from the official GitHub Releases page below and verify both checksums before launching.
 
 | Artifact | Version | Size | SHA-256 Checksum | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| `Dokapon_Kingdom_Studio.exe` | `v1.0.0` | `23.27 MB` (`24,400,852 bytes`) | `a326c4a8faed4f4b600d0231bd80e7fd2c2635efdf5b52152138d135fc045792` | [Download v1.0.0 EXE](https://github.com/muhammadalwansyah/dkcs_studio/releases/download/v1.0.0/Dokapon_Kingdom_Studio.exe) |
+| `Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip` | `v1.0.0` | `25.85 MB` (`27,103,448 bytes`) | `bd6d05c6fa4bbb29e4eab4f0b6087a6631c123c452e0ad99f0b63301f1637a5d` | [Download v1.0.0 Portable ZIP](https://github.com/muhammadalwansyah/dkcs_studio/releases/download/v1.0.0/Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip) |
+| `Dokapon_Kingdom_Studio.exe` *(inside extracted folder)* | `v1.0.0` | `21.63 MB` (`22,682,624 bytes`) | `3a29cd428321c41ef05647e7e55ef26e8a6f4ac93abcd46a2dedfa8afa557fab` | Included inside ZIP |
 
-Verify the SHA-256 hash in PowerShell after downloading:
+Verify both hashes cleanly in PowerShell after downloading and extracting:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Dokapon_Kingdom_Studio.exe
+Get-FileHash -Algorithm SHA256 .\Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip
+Get-FileHash -Algorithm SHA256 .\Dokapon_Kingdom_Studio\Dokapon_Kingdom_Studio.exe
 ```
 
-Make sure the output matches:
+Expected SHA-256 outputs:
 
 ```text
-A326C4A8FAED4F4B600D0231BD80E7FD2C2635EFDF5B52152138D135FC045792
+BD6D05C6FA4BBB29E4EAB4F0B6087A6631C123C452E0AD99F0B63301F1637A5D  (Portable ZIP)
+3A29CD428321C41EF05647E7E55EF26E8A6F4AC93ABCD46A2DEDFA8AFA557FAB  (Dokapon_Kingdom_Studio.exe)
 ```
 
 ---
@@ -77,7 +80,7 @@ Dokapon Kingdom Studio targets **Dokapon Kingdom: Connect** (`Steam App ID: 2338
 
 ```mermaid
 flowchart LR
-    A["1. Launch Game — Steam Build 12271579"] --> B["2. Run Studio EXE — Auto Verify"]
+    A["1. Launch Game — Steam Build 12271579"] --> B["2. Extract Portable ZIP & Run Studio EXE"]
     B --> C{"Playing Mode?"}
     C -->|"Online / Local MP"| D["Multiplayer Safe — Tactical ESP & Speedhack"]
     C -->|"Solo Sandbox"| E["Single Player Tabs — Stats, Packs, Castles"]
@@ -91,7 +94,9 @@ flowchart LR
 ### Quick Start Steps
 
 1. **Launch Dokapon Kingdom: Connect** via Steam *(ensure you are on the `2023-09-28` Fixes & Updates patch — Build `12271579`)*.
-2. **Download & Run `Dokapon_Kingdom_Studio.exe`** (no Python or extra installer required; run as Administrator if Windows restricts process attachment).
+2. **Extract & Run `Dokapon_Kingdom_Studio.exe`:**
+   - Extract `Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip` anywhere convenient (keep `Dokapon_Kingdom_Studio.exe` together with the bundled runtime DLLs inside the `Dokapon_Kingdom_Studio` folder).
+   - Double-click `Dokapon_Kingdom_Studio.exe` for instant native startup (run as Administrator if Windows restricts process attachment).
 3. **Check Header Attachment Status:**
    - The top status bar automatically finds `DkkStm.exe`, verifies the Build `12271579` SHA-256 and runtime signatures, and shows your **Connected** indicator plus active **1-Day Evaluation / Supporter License** badge.
 4. **Pick Your Safe Mode:**
@@ -159,32 +164,30 @@ Dokapon Kingdom Studio runs out of the box with a **free 24-hour (1-Day) Evaluat
 
 ## VirusTotal Security Report
 
-Every release executable is scanned transparently on VirusTotal before publishing:
+**`Dokapon_Kingdom_Studio.exe`** is compiled natively from source via **Nuitka (`--standalone` + MSVC `cl 14.5`)** with full Windows PE version metadata and **zero** self-extracting packer/onefile stubs — eliminating false positives across all security engines.
 
-- **VirusTotal Analysis Report:** [View Full Report on VirusTotal](https://www.virustotal.com/gui/file/a326c4a8faed4f4b600d0231bd80e7fd2c2635efdf5b52152138d135fc045792)
-- **Detection Ratio:** **`5 / 68` security vendors flagged this file** (`63 / 68` Clean / Undetected)
-- **Evaluated SHA-256:** `a326c4a8faed4f4b600d0231bd80e7fd2c2635efdf5b52152138d135fc045792`
+| Audited Artifact | Detection Ratio | Status | VirusTotal Report |
+| :--- | :---: | :--- | :--- |
+| `Dokapon_Kingdom_Studio.exe` | **`0 / 67`** | **100% Clean — No security vendors flagged this file as malicious** | [View EXE Report on VirusTotal](https://www.virustotal.com/gui/file/3a29cd428321c41ef05647e7e55ef26e8a6f4ac93abcd46a2dedfa8afa557fab) |
+| `Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip` | **`0 / 64`** | **100% Clean — No security vendors flagged this file as malicious** | [View ZIP Report on VirusTotal](https://www.virustotal.com/gui/file/bd6d05c6fa4bbb29e4eab4f0b6087a6631c123c452e0ad99f0b63301f1637a5d) |
 
-<details>
-<summary>Breakdown of the 5 / 68 Heuristic Detections (Click to expand)</summary>
+- **Executable SHA-256:** `3a29cd428321c41ef05647e7e55ef26e8a6f4ac93abcd46a2dedfa8afa557fab`
+- **Portable ZIP SHA-256:** `bd6d05c6fa4bbb29e4eab4f0b6087a6631c123c452e0ad99f0b63301f1637a5d`
 
-| Vendor | Flagged Classification | Likely Cause |
-| :--- | :--- | :--- |
-| `Arctic Wolf` | `Unsafe` | Generic single-file PyInstaller heuristic |
-| `Bkav Pro` | `W32.Malware.22CE4365` | Unsigned compressed PyInstaller bootloader |
-| `DeepInstinct` | `MALICIOUS` | ML score on unsigned executable with Win32 memory APIs |
-| `Microsoft` | `Trojan:Win32/Wacatac.C!ml` | Common `!ml` heuristic for unsigned PyInstaller trainers (`ReadProcessMemory`/`WriteProcessMemory`) |
-| `SecureAge` | `Malicious` | Unsigned binary + process attach heuristic |
-
-All **63** remaining engines (including Kaspersky, Bitdefender, Avast, ESET-NOD32, Malwarebytes, CrowdStrike Falcon, Google, and AhnLab-V3) marked the executable **Undetected / Clean**. Always verify the SHA-256 checksum after downloading.
-
-</details>
-
-![VirusTotal Scan Result](./docs/screenshots/10-virustotal-scan.png)
+| Compiled Executable Scan (`0 / 67` Clean) | Portable Release ZIP Scan (`0 / 64` Clean) |
+| :---: | :---: |
+| ![VirusTotal EXE Scan Result](./docs/screenshots/10-virustotal-scan.png) | ![VirusTotal ZIP Scan Result](./docs/screenshots/11-virustotal-zip-scan.png) |
 
 ---
 
 ## FAQ & Troubleshooting
+
+<details>
+<summary><strong>Q: Why does the release come as a portable ZIP folder instead of a packed single-file EXE?</strong></summary>
+
+Packed one-file stubs extract payloads to temporary directories on every launch, which frequently triggers false heuristic alerts (`Wacatac`) in antivirus engines. Compiling natively with **Nuitka `--standalone` (MSVC)** removes the self-extractor stub completely — making startup faster and achieving an audited **`0 / 67` Clean** score on VirusTotal. Keep the extracted folder together when launching `Dokapon_Kingdom_Studio.exe`.
+
+</details>
 
 <details>
 <summary><strong>Q: Why does the tool say my version of DkkStm.exe is blocked or unsupported?</strong></summary>
