@@ -1,0 +1,16 @@
+# Local build binaries (published exclusively via GitHub Releases)
+dist/
+*.exe
+build/
+
+# Python / Private assets (must never be committed to this binary-only repo)
+*.py
+*.pyw
+*.pem
+creator_private/
+tools/
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
