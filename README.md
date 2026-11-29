@@ -2,10 +2,10 @@
 
 > **Dokapon Kingdom Connect Steam Studio** — Modern dark-themed companion, read-only Tactical ESP radar, local frame pacer, and offline sandbox trainer for **Dokapon Kingdom: Connect** on PC (Steam).
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-6366f1?style=for-the-badge)](https://github.com/muhammadalwansyah/dkcs_studio/releases/tag/v1.0.0)
+[![Release](https://img.shields.io/badge/Release-v1.1.0-6366f1?style=for-the-badge)](https://github.com/muhammadalwansyah/dkcs_studio/releases/tag/v1.1.0)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0ea5e9?style=for-the-badge)](https://github.com/muhammadalwansyah/dkcs_studio/releases/latest)
 [![Steam Build](https://img.shields.io/badge/Steam%20Build-12271579-22c55e?style=for-the-badge)](#supported-game-version--safety-gate)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F67%20Clean-22c55e?style=for-the-badge)](#virustotal-security-report)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F54%20%C2%B7%200%2F65%20Clean-22c55e?style=for-the-badge)](#virustotal-security-report-0--54-exe--0--65-zip-clean)
 [![Support](https://img.shields.io/badge/Support-SociaBuzz%20Tribe-ec4899?style=for-the-badge)](https://sociabuzz.com/t77ghoib/tribe)
 
 > [!IMPORTANT]
@@ -14,13 +14,14 @@
 > **Dokapon Kingdom Studio** is an independent, unofficial fan-made companion and memory-research tool built strictly for **development, research, UI/UX experimentation, and offline single-player sandbox play**.
 > It is **NOT affiliated with, endorsed by, sponsored by, or connected to** Dokapon, Sting, Idea Factory International, Compile Heart, Examu, or Valve / Steam in any way. All game trademarks, characters, and assets belong to their respective owners.
 >
-> **Binary-Only Public Repository:** This GitHub repository publishes **only** the compiled Windows portable release (`Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip`), documentation, license, and screenshots. Source code and signing utilities are intentionally withheld from public distribution.
+> **Binary-Only Public Repository:** This GitHub repository publishes **only** the compiled Windows portable release (`Dokapon_Kingdom_Studio_v1.1.0_Portable_x64.zip`), documentation, license, and screenshots. Source code and signing utilities are intentionally withheld from public distribution.
 
 ---
 
 ## Table of Contents
 
 - [Download & Verify](#download--verify)
+- [What's New in v1.1.0](#whats-new-in-v110)
 - [Supported Game Version & Safety Gate](#supported-game-version--safety-gate)
 - [Usage Flow & Step-by-Step Guide](#usage-flow--step-by-step-guide)
 - [Feature Showcase & Screenshots](#feature-showcase--screenshots)
@@ -28,7 +29,7 @@
   - [Single Player Only (Sandbox & World Control)](#single-player-only-sandbox--world-control)
   - [System, Activity Logs & Freemium Licensing](#system-activity-logs--freemium-licensing)
 - [Freemium Model & Supporter Activation](#freemium-model--supporter-activation)
-- [VirusTotal Security Report (0 / 67 Clean)](#virustotal-security-report)
+- [VirusTotal Security Report (0 / 54 EXE · 0 / 65 ZIP Clean)](#virustotal-security-report-0--54-exe--0--65-zip-clean)
 - [FAQ & Troubleshooting](#faq--troubleshooting)
 
 ---
@@ -39,22 +40,31 @@ Download the native compiled portable archive exclusively from the official GitH
 
 | Artifact | Version | Size | SHA-256 Checksum | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| `Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip` | `v1.0.0` | `25.85 MB` (`27,103,448 bytes`) | `bd6d05c6fa4bbb29e4eab4f0b6087a6631c123c452e0ad99f0b63301f1637a5d` | [Download v1.0.0 Portable ZIP](https://github.com/muhammadalwansyah/dkcs_studio/releases/download/v1.0.0/Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip) |
-| `Dokapon_Kingdom_Studio.exe` *(inside extracted folder)* | `v1.0.0` | `21.63 MB` (`22,682,624 bytes`) | `3a29cd428321c41ef05647e7e55ef26e8a6f4ac93abcd46a2dedfa8afa557fab` | Included inside ZIP |
+| `Dokapon_Kingdom_Studio_v1.1.0_Portable_x64.zip` | `v1.1.0` | `25.88 MB` (`27,133,702 bytes`) | `97107182cd614e58687ac9025391bc35a982c4bb8b695568976f00d05040bc95` | [Download v1.1.0 Portable ZIP](https://github.com/muhammadalwansyah/dkcs_studio/releases/download/v1.1.0/Dokapon_Kingdom_Studio_v1.1.0_Portable_x64.zip) |
+| `Dokapon_Kingdom_Studio.exe` *(inside extracted folder)* | `v1.1.0` | `21.72 MB` (`22,772,736 bytes`) | `c39b77e5bb49601f3144183dc43b69dca004cbf29501383cd69c90a1eb61360f` | Included inside ZIP |
 
 Verify both hashes cleanly in PowerShell after downloading and extracting:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip
+Get-FileHash -Algorithm SHA256 .\Dokapon_Kingdom_Studio_v1.1.0_Portable_x64.zip
 Get-FileHash -Algorithm SHA256 .\Dokapon_Kingdom_Studio\Dokapon_Kingdom_Studio.exe
 ```
 
 Expected SHA-256 outputs:
 
 ```text
-BD6D05C6FA4BBB29E4EAB4F0B6087A6631C123C452E0AD99F0B63301F1637A5D  (Portable ZIP)
-3A29CD428321C41EF05647E7E55EF26E8A6F4AC93ABCD46A2DEDFA8AFA557FAB  (Dokapon_Kingdom_Studio.exe)
+97107182CD614E58687AC9025391BC35A982C4BB8B695568976F00D05040BC95  (Portable ZIP)
+C39B77E5BB49601F3144183DC43B69DCA004CBF29501383CD69C90A1EB61360F  (Dokapon_Kingdom_Studio.exe)
 ```
+
+---
+
+## What's New in v1.1.0
+
+- **Fixed Wild Monster Override & Crash:** Resolved a crash on follow-up yellow-space encounters when using **Force Selected Monster on Next Wild Encounter**, and fixed live dropdown selection updates so switching **Wild Monster** or **Target Visitor** immediately updates the active override.
+- **Fixed Pre-Spin 1–5 Wheel Spinner Override:** Selecting multi-wheel rolls (`2–5` dice / `5x Max (30)`) now arms multi-wheel spins cleanly on your turn without requiring a Multi-Spinner item first, while avoiding interference with CPU turns or board movement.
+- **New — Post-Spin Step Changer (After Rolling):** Override remaining movement steps (`0–63` steps plus `Stop Here (0)`, `1`, `3`, `6`, `12`, and `30` quick presets) *after* spinning the dice, with automatic reachable-space map highlight updates.
+- **Verified Gameplay Labels & Status Accuracy:** Corrected **Local Items Value**, **Salary Bonus Progress**, and **Robbery Cooldown** fields, split active status switches (**Poison**, **Curse**, **Z Plague**) from verified turn timers, updated **Tactical ESP** 4-Player status badges, and cleaned up the **Sunday Event** dropdown selector.
 
 ---
 
@@ -95,7 +105,7 @@ flowchart LR
 
 1. **Launch Dokapon Kingdom: Connect** via Steam *(ensure you are on the `2023-09-28` Fixes & Updates patch — Build `12271579`)*.
 2. **Extract & Run `Dokapon_Kingdom_Studio.exe`:**
-   - Extract `Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip` anywhere convenient (keep `Dokapon_Kingdom_Studio.exe` together with the bundled runtime DLLs inside the `Dokapon_Kingdom_Studio` folder).
+   - Extract `Dokapon_Kingdom_Studio_v1.1.0_Portable_x64.zip` anywhere convenient (keep `Dokapon_Kingdom_Studio.exe` together with the bundled runtime DLLs inside the `Dokapon_Kingdom_Studio` folder).
    - Double-click `Dokapon_Kingdom_Studio.exe` for instant native startup (run as Administrator if Windows restricts process attachment).
 3. **Check Header Attachment Status:**
    - The top status bar automatically finds `DkkStm.exe`, verifies the Build `12271579` SHA-256 and runtime signatures, and shows your **Connected** indicator plus active **1-Day Evaluation / Supporter License** badge.
@@ -125,7 +135,7 @@ flowchart LR
 | Player, Stats & Jobs | Gear, Items & Bag Packs |
 | :---: | :---: |
 | ![Player Stats and Jobs](./docs/screenshots/03-player-stats-jobs.png) | ![Gear and Bag Packs](./docs/screenshots/04-gear-bag-packs.png) |
-| Inspect and customize HP, SP, ATK, DEF, MAG, SPD, Level, XP, Gold, Bank savings, Job level mastery, Status ailments, and active player slot cleanly using player-friendly labels. | Full 12-slot Field Item & 12-slot Field Magic loadout manager with searchable item pickers, built-in meta presets (Super Spinner, Revival, Deathblock, etc.), and instant one-click bag fills. |
+| Inspect and customize HP, SP, ATK, DEF, MAG, SPD, Level, XP, Pocket Gold, Local Items Value, Job mastery, Salary Bonus Progress, Status flags/timers, and active player slot cleanly using player-friendly labels. | Full 12-slot Field Item & 12-slot Field Magic loadout manager with searchable item pickers, built-in meta presets (Super Spinner, Revival, Deathblock, etc.), and instant one-click bag fills. |
 
 | Custom Favorite Pack Builder | Appearance & 3D Models |
 | :---: | :---: |
@@ -135,7 +145,7 @@ flowchart LR
 | Events, Dice & Darkling Sandbox | World Map, Towns & Continent Castles |
 | :---: | :---: |
 | ![Events Dice and Darkling](./docs/screenshots/07-events-dice-darkling.png) | ![World Castles and Towns](./docs/screenshots/08-world-castles-towns.png) |
-| Toggle fixed spinner/dice rolls, Darkling contracts, weekly/turn counters, Chapter progression, and encounter behaviors for testing routes quickly. | Dedicated **Continent Castles (`7` Castles)** manager kept strictly separate from the **Towns (`50` Towns)** editor, with one-click owner reassignment, investment levels, teleporter, and battle sandbox controls. |
+| Lock 1–5 spinner rolls pre-spin, change remaining steps after rolling via **Post-Spin Step Changer**, or configure Darkling contracts, weekly/turn counters, Chapter progression, and encounter rules cleanly. | Dedicated **Continent Castles (`7` Castles)** manager kept strictly separate from the **Towns (`50` Towns)** editor, with one-click owner reassignment, investment levels, teleporter, and live Wild Monster encounter overrides. |
 
 ---
 
@@ -162,19 +172,19 @@ Dokapon Kingdom Studio runs out of the box with a **free 24-hour (1-Day) Evaluat
 
 ---
 
-## VirusTotal Security Report
+## VirusTotal Security Report (0 / 54 EXE · 0 / 65 ZIP Clean)
 
-**`Dokapon_Kingdom_Studio.exe`** is compiled natively from source via **Nuitka (`--standalone` + MSVC `cl 14.5`)** with full Windows PE version metadata and **zero** self-extracting packer/onefile stubs — eliminating false positives across all security engines.
+**`Dokapon_Kingdom_Studio.exe`** (`v1.1.0`) is compiled natively from source via **Nuitka (`--standalone` + MSVC `cl 14.5`)** with full Windows PE version metadata and **zero** self-extracting packer/onefile stubs — eliminating false positives across all security engines.
 
 | Audited Artifact | Detection Ratio | Status | VirusTotal Report |
 | :--- | :---: | :--- | :--- |
-| `Dokapon_Kingdom_Studio.exe` | **`0 / 67`** | **100% Clean — No security vendors flagged this file as malicious** | [View EXE Report on VirusTotal](https://www.virustotal.com/gui/file/3a29cd428321c41ef05647e7e55ef26e8a6f4ac93abcd46a2dedfa8afa557fab) |
-| `Dokapon_Kingdom_Studio_v1.0.0_Portable_x64.zip` | **`0 / 64`** | **100% Clean — No security vendors flagged this file as malicious** | [View ZIP Report on VirusTotal](https://www.virustotal.com/gui/file/bd6d05c6fa4bbb29e4eab4f0b6087a6631c123c452e0ad99f0b63301f1637a5d) |
+| `Dokapon_Kingdom_Studio.exe` | **`0 / 54`** | **100% Clean — No security vendors flagged this file as malicious** | [View EXE Report on VirusTotal](https://www.virustotal.com/gui/file/c39b77e5bb49601f3144183dc43b69dca004cbf29501383cd69c90a1eb61360f) |
+| `Dokapon_Kingdom_Studio_v1.1.0_Portable_x64.zip` | **`0 / 65`** | **100% Clean — No security vendors flagged this file as malicious** | [View ZIP Report on VirusTotal](https://www.virustotal.com/gui/file/97107182cd614e58687ac9025391bc35a982c4bb8b695568976f00d05040bc95) |
 
-- **Executable SHA-256:** `3a29cd428321c41ef05647e7e55ef26e8a6f4ac93abcd46a2dedfa8afa557fab`
-- **Portable ZIP SHA-256:** `bd6d05c6fa4bbb29e4eab4f0b6087a6631c123c452e0ad99f0b63301f1637a5d`
+- **Executable SHA-256:** `c39b77e5bb49601f3144183dc43b69dca004cbf29501383cd69c90a1eb61360f`
+- **Portable ZIP SHA-256:** `97107182cd614e58687ac9025391bc35a982c4bb8b695568976f00d05040bc95`
 
-| Compiled Executable Scan (`0 / 67` Clean) | Portable Release ZIP Scan (`0 / 64` Clean) |
+| Compiled Executable Scan (`0 / 54` Clean) | Portable Release ZIP Scan (`0 / 65` Clean) |
 | :---: | :---: |
 | ![VirusTotal EXE Scan Result](./docs/screenshots/10-virustotal-scan.png) | ![VirusTotal ZIP Scan Result](./docs/screenshots/11-virustotal-zip-scan.png) |
 
@@ -185,7 +195,7 @@ Dokapon Kingdom Studio runs out of the box with a **free 24-hour (1-Day) Evaluat
 <details>
 <summary><strong>Q: Why does the release come as a portable ZIP folder instead of a packed single-file EXE?</strong></summary>
 
-Packed one-file stubs extract payloads to temporary directories on every launch, which frequently triggers false heuristic alerts (`Wacatac`) in antivirus engines. Compiling natively with **Nuitka `--standalone` (MSVC)** removes the self-extractor stub completely — making startup faster and achieving an audited **`0 / 67` Clean** score on VirusTotal. Keep the extracted folder together when launching `Dokapon_Kingdom_Studio.exe`.
+Packed one-file stubs extract payloads to temporary directories on every launch, which frequently triggers false heuristic alerts (`Wacatac`) in antivirus engines. Compiling natively with **Nuitka `--standalone` (MSVC)** removes the self-extractor stub completely — making startup faster and achieving an audited **`0 / 54` (`0 / 65` ZIP) Clean** score on VirusTotal. Keep the extracted folder together when launching `Dokapon_Kingdom_Studio.exe`.
 
 </details>
 
